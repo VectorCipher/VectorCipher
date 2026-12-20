@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner.png" alt="Naitik Pal" width="100%" />
+  <img src="./Exploded mechanical hummingbird blueprint.png" alt="Naitik Pal" width="100%" />
 </p>
 
 <h1 align="center">Hello, I'm Naitik Pal 👋</h1>
