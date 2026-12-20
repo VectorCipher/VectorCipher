@@ -1,74 +1,92 @@
 # Hello, I'm Naitik Pal 👋
 
-I'm an AI Researcher and Engineer passionate about building intelligent systems at the intersection of Computer Vision, Generative AI and Reinforcement Learning.
+I'm an **AI Researcher & Engineer** and a B.Tech undergraduate at the Indian Institute of Information Technology (IIIT) Una, passionate about building intelligent, autonomous, and efficient AI systems.
 
-Currently, I am:
+My interests lie at the intersection of foundation models, computer vision, reinforcement learning, and agentic AI. I enjoy exploring novel neural architectures, implementing research papers, and translating research into real-world applications.
 
-* 🔬 Research Intern at Reagvis Labs
-* 🎓 Summer Research Intern at IIT Mandi
+## 🔬 Research & Professional Experience
 
-My work focuses on developing AI systems that solve real-world problems in healthcare, security, and autonomous decision-making.
+- Former Research Intern — Reagvis Labs
+- Former Summer Research Intern — IIT Mandi
+- Former GenAI Engineer Intern — EXAQuick
 
----
+## 🌐 Leadership
 
-## 🚀 Current Work
-
-I am actively working on projects involving:
-
-* Medical AI
-* Large Language Models (LLMs)
-* Reinforcement Learning
-* Deepfake Detection & Localization
-* Agentic AI Systems
-* Autonomous Security Agents
+- Vice President — AAVESH, Technical Club of IIIT Una
 
 ---
 
-## 💼 Featured Projects
+## 🏆 Research & Achievements
 
-### 🩺 MedGPT – Medical Assistant
-
-An end-to-end Medical Assistant Chatbot built using LangChain and Pinecone Vector Database.
-
-MedGPT leverages Retrieval-Augmented Generation (RAG) to answer medical queries using trusted medical knowledge sources such as the Gale Encyclopedia of Medicine. The platform provides an intuitive conversational experience and integrates both backend intelligence and user-friendly interfaces.
+- **CVPR NTIRE 2026 Image Denoising Challenge — Rank 6:** Explored ensemble-based image restoration using Restormer, XFormer, and SCUNet.
 
 ---
 
-### 🧠 MedTSRL
+## 🚀 Featured Projects
+
+### ⚔️ WRAITH — Autonomous AI Penetration Testing Agent
+
+A fully local, autonomous AI-powered security assessment framework that combines LLM-based reasoning with high-performance security execution modules.
+
+Built using a hybrid Python and Go architecture, WRAITH explores autonomous planning, tool orchestration, vulnerability assessment, and intelligent decision-making for authorized security testing.
+
+**Domains:** Agentic AI · Cybersecurity · LLMs · Autonomous Agents · Distributed Systems
+
+### 🧠 MedTSRL — Medical Deepfake Detection & Localization
 
 **MedTSRL: A Tutor-Student Reinforcement Learning Framework for Density-Aware Medical Deepfake Localization**
 
-A research-focused framework designed to improve localization of manipulated regions in medical images using reinforcement learning and density-aware supervision.
-MedTSRL aims to bridge the gap between accurate classification and precise manipulation localization in medical imaging systems.
+A research-focused framework investigating density-aware supervision and tutor-student reinforcement learning for identifying manipulated regions in medical images.
+
+The research explores the gap between image-level classification and precise manipulation localization in medical imaging systems.
+
+**Domains:** Medical AI · Reinforcement Learning · Deepfake Detection · Image Segmentation
+
+### 🩺 MedGPT — Retrieval-Augmented Medical Assistant
+
+An end-to-end medical assistant leveraging Retrieval-Augmented Generation (RAG) to generate context-aware responses grounded in trusted medical knowledge sources.
+
+Built using LangChain and Pinecone, MedGPT explores knowledge retrieval, semantic search, and domain-specific conversational AI.
+
+**Domains:** Generative AI · RAG · Vector Databases · Healthcare AI
 
 ---
 
-### ⚔️ WRAITH: Autonomous AI Penetration Testing Agent
+## 🌱 Current Research & Exploration
 
-WRAITH is a fully local, autonomous AI-powered penetration testing agent designed to perform intelligent security assessments.
-
-The system leverages local Large Language Models to autonomously reason, plan, and execute penetration testing workflows against web targets while maintaining a completely local execution environment.
+- Foundation Models and Large Language Models
+- Efficient Transformer Architectures
+- Adaptive Computation and Reasoning
+- Agentic AI and Autonomous Multi-Agent Systems
+- Self-Supervised and Representation Learning
+- Computer Vision and Multimodal Intelligence
+- Reinforcement Learning and Decision-Making
+- AI-Powered Cybersecurity
+- Medical Artificial Intelligence
 
 ---
 
-## 🎯 Research Interests
+## 💻 Technical Expertise
 
-* Medical Artificial Intelligence
-* Deepfake Detection
-* Computer Vision
-* Reinforcement Learning
-* Agentic AI Systems
-* Large Language Models
-* AI for Cybersecurity
-* Explainable AI
+**Programming Languages:** Python, C++, Go, JavaScript, TypeScript
+
+**AI & Deep Learning:** PyTorch, TensorFlow, Hugging Face, OpenCV, Scikit-learn
+
+**Generative AI:** LLMs, RAG, LangChain, LoRA, Vector Databases, Agentic Workflows
+
+**Systems & Development:** FastAPI, gRPC, Docker, Git
+
+**Research Domains:** Foundation Models, Computer Vision, Signal Processing, Reinforcement Learning, Medical AI
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/VectorCipher
-* LinkedIn: https://linkedin.com/in/naitikpal
+- **GitHub:** [VectorCipher](https://github.com/VectorCipher)
+- **LinkedIn:** [Naitik Pal](https://linkedin.com/in/naitikpal)
+
+Open to research collaborations, AI/ML engineering opportunities, and challenging research problems.
 
 ---
 
-> Building intelligent systems that combine research, autonomy, and real-world impact.
+> Exploring the boundaries of machine intelligence through research, engineering, and experimentation.
