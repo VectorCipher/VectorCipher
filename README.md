@@ -136,7 +136,3 @@ Open to research collaborations, AI/ML engineering opportunities, and challengin
 <p align="center">
   <i>Exploring the boundaries of machine intelligence through research, engineering, and experimentation.</i>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VectorCipher&color=grey&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</p>
