@@ -1,4 +1,26 @@
-# Hello, I'm Naitik Pal 👋
+
+<p align="center">
+  <img src="./banner.png" alt="Naitik Pal" width="100%" />
+</p>
+
+<h1 align="center">Hello, I'm Naitik Pal 👋</h1>
+
+<p align="center">
+  <b>AI Researcher & Engineer | IIIT Una</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/VectorCipher">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/naitikpal">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
 
 I'm an **AI Researcher & Engineer** and a B.Tech undergraduate at the Indian Institute of Information Technology (IIIT) Una, passionate about building intelligent, autonomous, and efficient AI systems.
 
@@ -6,13 +28,13 @@ My interests lie at the intersection of foundation models, computer vision, rein
 
 ## 🔬 Research & Professional Experience
 
-- Former Research Intern — Reagvis Labs
-- Former Summer Research Intern — IIT Mandi
-- Former GenAI Engineer Intern — EXAQuick
+- Former Research Intern — **Reagvis Labs**
+- Former Summer Research Intern — **IIT Mandi**
+- Former GenAI Engineer Intern — **EXAQuick**
 
 ## 🌐 Leadership
 
-- Vice President — AAVESH, Technical Club of IIIT Una
+- Vice President — **AAVESH**, Technical Club of IIIT Una
 
 ---
 
@@ -68,15 +90,37 @@ Built using LangChain and Pinecone, MedGPT explores knowledge retrieval, semanti
 
 ## 💻 Technical Expertise
 
-**Programming Languages:** Python, C++, Go, JavaScript, TypeScript
+### Programming Languages
 
-**AI & Deep Learning:** PyTorch, TensorFlow, Hugging Face, OpenCV, Scikit-learn
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-**Generative AI:** LLMs, RAG, LangChain, LoRA, Vector Databases, Agentic Workflows
+### AI & Deep Learning
 
-**Systems & Development:** FastAPI, gRPC, Docker, Git
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**Research Domains:** Foundation Models, Computer Vision, Signal Processing, Reinforcement Learning, Medical AI
+### Generative AI
+
+![LLMs](https://img.shields.io/badge/LLMs-181717?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LoRA](https://img.shields.io/badge/LoRA-7C3AED?style=flat-square)
+![Vector Databases](https://img.shields.io/badge/Vector%20Databases-2563EB?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-181717?style=flat-square)
+
+### Systems & Development
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -89,4 +133,10 @@ Open to research collaborations, AI/ML engineering opportunities, and challengin
 
 ---
 
-> Exploring the boundaries of machine intelligence through research, engineering, and experimentation.
+<p align="center">
+  <i>Exploring the boundaries of machine intelligence through research, engineering, and experimentation.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=VectorCipher&color=grey&style=flat-square&label=Profile+Views" alt="Profile Views" />
+</p>
